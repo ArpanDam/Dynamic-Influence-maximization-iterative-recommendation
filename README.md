@@ -1,6 +1,6 @@
-This is the code for DNInf - a method to find topic aware dyanamic influencer for each snapshot.
+This repository contains the implementation of **DTInf-AR**, a framework for identifying top-k topic-aware influencers and top-r relevant badges at each snapshot of an evolving social network.
 
-**How to run the DynTriad.py **
+**How to run the DynTriad-AR.py **
 
 
     conda create --name myenv python=3.6  **## Creating venv**
